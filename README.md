@@ -28,6 +28,8 @@ This repository provides the triple-task virtual sensor model definitions, pre-t
 └── figures/                                   # Forecast trace plots (Observed vs. RF-10, RF-100, 1D-CNN, LSTM)
 ```
 
+**Note:** `.h5` and `.pkl` files are desktop Keras/scikit-learn serialization files (including HDF5/optimizer metadata and Python object overhead), whereas Table 3 in the paper reports compiled ESP32-S3 TFLite flatbuffer and `m2cgen` native-C model footprints.
+
 ## Usage
 
 Tested with Python 3.12, TensorFlow 2.18.0, Keras 3.7.0, and scikit-learn 1.3.2.
